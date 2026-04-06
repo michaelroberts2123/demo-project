@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predictive Analytics Project</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #1f2937;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #111827;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #d1d5db;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        h2 {
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 5px;
+        }
+
+        .card {
+            background: #f3f4f6;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1f2937;
+            color: white;
+            margin-top: 40px;
+        }
+
+        button {
+            padding: 10px 15px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Predictive Analytics Project</h1>
+    <p>ISOM 835 – Machine Learning with Python</p>
+</header>
+
+<nav>
+    <a href="#overview">Overview</a>
+    <a href="#dataset">Dataset</a>
+    <a href="#eda">EDA</a>
+    <a href="#modeling">Modeling</a>
+    <a href="#insights">Insights</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="overview">
+    <h2>Project Overview</h2>
+    <p>
+        This project follows the full predictive analytics workflow including data exploration,
+        preprocessing, modeling, and insights generation.
+    </p>
+
+    <div class="card">
+        <strong>Goal:</strong> Answer business-driven questions using machine learning models.
+    </div>
+
+    <div class="card">
+        <strong>Tools:</strong> Python, Pandas, Scikit-learn, XGBoost, Matplotlib
+    </div>
+</section>
+
+<section id="dataset">
+    <h2>Dataset</h2>
+    <p>
+        Describe your dataset here (source, size, features, why you chose it).
+    </p>
+
+    <button onclick="showDatasetInfo()">Click for Dataset Details</button>
+    <p id="datasetInfo"></p>
+</section>
+
+<section id="eda">
+    <h2>Exploratory Data Analysis</h2>
+    <p>
+        Key findings from your data exploration.
+    </p>
+
+    <div class="card">• Example: Strong correlation between X and Y</div>
+    <div class="card">• Example: Missing values in key variables</div>
+</section>
+
+<section id="modeling">
+    <h2>Modeling</h2>
+    <p>
+        Comparison of models used in this project.
+    </p>
+
+    <div class="card">
+        <strong>Model 1:</strong> Logistic Regression
+    </div>
+
+    <div class="card">
+        <strong>Model 2:</strong> Random Forest
+    </div>
+</section>
+
+<section id="insights">
+    <h2>Insights & Business Impact</h2>
+    <p>
+        Explain what your model results mean and how they can be used in real-world decisions.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Project Links</h2>
+    <p>
+        <a href="#">GitHub Repository</a><br>
+        <a href="#">Google Colab Notebook</a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Your Name | Predictive Analytics Portfolio</p>
+</footer>
+
+<script>
+    function showDatasetInfo() {
+        document.getElementById("datasetInfo").innerText =
+            "Dataset includes X rows and Y features. Sourced from Kaggle.";
+    }
+</script>
+
+</body>
+</html>
